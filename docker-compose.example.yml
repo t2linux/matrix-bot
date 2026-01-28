@@ -5,6 +5,7 @@ services:
       - MATRIX_HOMESERVER=https://matrix.org
       - MATRIX_USERNAME=your_username
       - MATRIX_PASSWORD=your_password
+      - IGNORE_BRIDGE_USERS=false
     volumes:
       - ./links.json:/usr/local/bin/links.json
     restart: unless-stopped

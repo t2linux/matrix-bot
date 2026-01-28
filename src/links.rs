@@ -17,6 +17,12 @@ impl LinkStore {
     pub fn get(&self, key: &str) -> Option<&String> {
         self.links.get(key)
     }
+
+    pub fn list_keys(&self) -> Vec<String> {
+        let mut keys: Vec<String> = self.links.keys().cloned().collect();
+        keys.sort();
+        keys
+    }
 }
 
 #[cfg(test)]
