@@ -1,0 +1,10 @@
+services:
+  matrix-bot:
+    image: ghcr.io/t2linux/matrix-bot:latest
+    environment:
+      - MATRIX_HOMESERVER=https://matrix.org
+      - MATRIX_USERNAME=your_username
+      - MATRIX_PASSWORD=your_password
+    volumes:
+      - ./links.json:/usr/local/bin/links.json
+    restart: unless-stopped
